@@ -5,3 +5,5 @@ If you have issues with controller input:
  - start the game through Steam
 
 ![controller_settings2](https://user-images.githubusercontent.com/1382274/212529384-3d9ba65b-42e8-48b2-89ab-3f8e83a059e4.png)
+
+The mod is tested to work with XBOX, PS4 and other generic controllers (mostly via Bluetooth).
