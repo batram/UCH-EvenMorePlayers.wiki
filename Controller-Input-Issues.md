@@ -1,9 +1,10 @@
 The mod works with more than 4 local players.
 If you have issues with controller input:
- - make sure that all your controllers show up in Steam Big Picture mode
- - enable Configuration Support for your controller in Controller Settings of Steam Big Picture mode
+ - enable `Steam Input` for Ultimate Chicken Horse
+ - make sure that all your controllers show up in Steam
+ - enable Configuration Support for your controller in Controller Settings of Steam
  - start the game through Steam
 
-![controller_settings2](https://user-images.githubusercontent.com/1382274/212529384-3d9ba65b-42e8-48b2-89ab-3f8e83a059e4.png)
+![image](https://github.com/user-attachments/assets/ca0d2724-dd5d-45c3-8704-afe6d105d056)
 
 The mod is tested to work with XBOX, PS4 and other generic controllers (mostly via Bluetooth).
