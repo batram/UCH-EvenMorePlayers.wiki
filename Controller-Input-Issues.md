@@ -7,4 +7,4 @@ If you have issues with controller input:
 
 ![image](https://github.com/user-attachments/assets/ca0d2724-dd5d-45c3-8704-afe6d105d056)
 
-The mod is tested to work with XBOX, PS4 and other generic controllers (mostly via Bluetooth).
+The mod is tested to work with XBOX, PS4 and other generic controllers.
