@@ -1,9 +1,3 @@
-How to install BepInEx and Even More Players for Ultimate Chicken Horse on macOS.
-
-Tested on a MacBook with an M4 chip (Apple Silicon) and macOS 27, using BepInEx 5.4.23.5 and the Steam version of the game.
-
-**Why macOS needs extra steps:** BepInEx 5 can only patch the game when it runs as Intel (x86_64) code. On Apple Silicon Macs the game has to run under Rosetta 2. The `run_bepinex.sh` script that ships with BepInEx starts the game as native Apple Silicon code, which loads BepInEx but no mods. Use the [custom `run_bepinex.sh`](https://gist.github.com/batram/0c4c816bd660a3e068e5631b07f39505) from this page instead. It also keeps the Steam overlay (Shift+Tab, friend invites) working.
-
 Contents:
 - [Manual installation](#manual-installation)
 - [Turning mods off](#turning-mods-off)
@@ -153,3 +147,7 @@ Barnyard should show **Game found** and **BepInEx installed**. You can then star
 
 ## Help
 Questions or problems: join the [UCH Mods discord](https://discord.gg/DACBGXVww7).
+
+
+Tested on:
+MacBook M4 (Apple Silicon), macOS 27, BepInEx 5.4.23.5
