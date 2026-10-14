@@ -56,6 +56,12 @@ The launch options are wrong. Enter exactly `/bin/sh run_bepinex.sh %command%`.
 
 In the **Terminal**, type `chmod u+r ` (with a space at the end), drag `run_bepinex.sh` from the game folder into the Terminal window and press Return.
 
+**"libdoorstop.dylib" Not Opened** / "Apple could not verify libdoorstop.dylib is free of malware"
+
+<!-- image: libdoorstop-not-opened.png -->
+
+Click **Done**, not Move to Trash. The `run_bepinex.sh` from BepInEx is still in the game folder: repeat step 4 and start the game again.
+
 **OS Error 0** / "Bad CPU type in executable"
 
 Rosetta is missing, e.g. after a macOS update. Repeat step 1.
