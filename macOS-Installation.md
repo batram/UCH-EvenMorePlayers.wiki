@@ -55,22 +55,17 @@ The launch options are wrong. Enter exactly `/bin/sh run_bepinex.sh %command%`.
 
 <img width="717" height="290" alt="os-error-257" src="https://github.com/user-attachments/assets/f86de1e0-7c95-48f2-b828-a33fda6a77ed" />
 
-This used to be a problem with older launch options, `/bin/sh run_bepinex.sh %command%` should not have this issue.
-In the **Terminal**, type `chmod u+r ` (with a space at the end), drag `run_bepinex.sh` from the game folder into the Terminal window and press Return.
+This mostly happened with the old full-path launch option and shouldn't happen with `/bin/sh run_bepinex.sh %command%`.
 
+If it does: in the **Terminal**, type `chmod u+r ` (with a space at the end), drag `run_bepinex.sh` from the game folder into the Terminal window and press Return.
 
 **"libdoorstop.dylib" Not Opened** / "Apple could not verify libdoorstop.dylib is free of malware"
 
-
 <img width="318" height="341" alt="libdoorstop-not-opened" src="https://github.com/user-attachments/assets/ff8d1681-7c8a-4b31-adda-322c417459dc" />
 
-Click **Done**, not Move to Trash. 
-You are likely using the default `run_bepinex.sh` file.
-Check that you downloaded the correct `run_bepinex.sh` replacement:
-https://gist.github.com/batram/0c4c816bd660a3e068e5631b07f39505
+Click **Done**, not Move to Trash. You are likely using the default `run_bepinex.sh` file. Check that you downloaded the correct `run_bepinex.sh` replacement (step 4): https://gist.github.com/batram/0c4c816bd660a3e068e5631b07f39505
 
-If you want to use the default `run_bepinex.sh` file you can unquarantine `libdoorstop.dylib` with `xattr -d com.apple.quarantine "libdoorstop.dylib"` in the terminal.
-
+If you want to use the default `run_bepinex.sh` file, you can unquarantine `libdoorstop.dylib` with `xattr -d com.apple.quarantine "libdoorstop.dylib"` in the terminal.
 
 **OS Error 0** / "Bad CPU type in executable"
 
