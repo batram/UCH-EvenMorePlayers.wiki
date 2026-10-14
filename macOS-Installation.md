@@ -47,25 +47,37 @@ To play without mods, clear the launch options.
 
 **OS Error 260**
 
-<!-- image: os-error-260.png -->
+<img width="488" height="237" alt="os-error-260" src="https://github.com/user-attachments/assets/f34f2c4d-482c-41bb-ae14-bc7191952780" />
 
 The launch options are wrong. Enter exactly `/bin/sh run_bepinex.sh %command%`.
 
 **OS Error 257** / "You do not have permission to open the document run_bepinex.sh"
 
-<!-- image: os-error-257.png -->
+<img width="717" height="290" alt="os-error-257" src="https://github.com/user-attachments/assets/f86de1e0-7c95-48f2-b828-a33fda6a77ed" />
 
+This used to be a problem with older launch options, `/bin/sh run_bepinex.sh %command%` should not have this issue.
 In the **Terminal**, type `chmod u+r ` (with a space at the end), drag `run_bepinex.sh` from the game folder into the Terminal window and press Return.
+
 
 **"libdoorstop.dylib" Not Opened** / "Apple could not verify libdoorstop.dylib is free of malware"
 
-<!-- image: libdoorstop-not-opened.png -->
 
-Click **Done**, not Move to Trash. The `run_bepinex.sh` from BepInEx is still in the game folder: repeat step 4 and start the game again.
+<img width="318" height="341" alt="libdoorstop-not-opened" src="https://github.com/user-attachments/assets/ff8d1681-7c8a-4b31-adda-322c417459dc" />
+
+Click **Done**, not Move to Trash. 
+You are likely using the default `run_bepinex.sh` file.
+Check that you downloaded the correct `run_bepinex.sh` replacement:
+https://gist.github.com/batram/0c4c816bd660a3e068e5631b07f39505
+
+If you want to use the default `run_bepinex.sh` file you can unquarantine `libdoorstop.dylib` with `xattr -d com.apple.quarantine "libdoorstop.dylib"` in the terminal.
+
 
 **OS Error 0** / "Bad CPU type in executable"
 
 Rosetta is missing, e.g. after a macOS update. Repeat step 1.
+```
+softwareupdate --install-rosetta
+```
 
 **No More button**
 
