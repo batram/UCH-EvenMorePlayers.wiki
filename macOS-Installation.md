@@ -36,7 +36,6 @@ Under **Launch Options**, enter:
 
 <img width="914" height="669" alt="steam-launch-options" src="https://github.com/user-attachments/assets/43ee4d1d-038f-431e-b164-33aa4b97fdfd" />
 
-
 **7. Play**
 
 Start the game from Steam. Online play now has a **More** button.
