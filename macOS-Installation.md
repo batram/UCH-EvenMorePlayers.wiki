@@ -27,14 +27,15 @@ Download `MorePlayersMod-x.x.x.zip` from the [releases](https://github.com/batra
 
 In Steam, right-click **Ultimate Chicken Horse** → **Properties…**
 
-<!-- image: steam-properties.png -->
+<img width="338" height="222" alt="steam-properties" src="https://github.com/user-attachments/assets/dd545a99-cc8b-486c-ba84-6e6c5feec006" />
 
 Under **Launch Options**, enter:
 ```
 /bin/sh run_bepinex.sh %command%
 ```
 
-<!-- image: steam-launch-options.png -->
+<img width="914" height="669" alt="steam-launch-options" src="https://github.com/user-attachments/assets/43ee4d1d-038f-431e-b164-33aa4b97fdfd" />
+
 
 **7. Play**
 
