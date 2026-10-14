@@ -97,7 +97,7 @@ chmod u+x Barnyard
 ./Barnyard
 ```
 
-<!-- image: barnyard-terminal.png -->
+<img width="624" height="429" alt="barnyard-terminal" src="https://github.com/user-attachments/assets/8c27c9be-2f83-423e-b8dc-a080f319698f" />
 
 Steps 2 and 3 are needed once per download. Afterwards, open Barnyard by repeating step 2 and running `./Barnyard`.
 
